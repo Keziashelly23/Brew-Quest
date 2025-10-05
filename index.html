@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>☕ Brew Quest - Coffee Recipe Collection</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Landing Page -->
+    <div id="landing-page" class="page active">
+        <div class="landing-container">
+            <div class="pixel-scene">
+                <!-- Pixel Art Coffee Machine -->
+                <div class="pixel-coffee-machine">
+                    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Base -->
+                        <rect x="10" y="70" width="80" height="20" fill="#8B4513"/>
+                        <!-- Body -->
+                        <rect x="20" y="40" width="60" height="30" fill="#654321"/>
+                        <!-- Top -->
+                        <rect x="15" y="35" width="70" height="10" fill="#8B4513"/>
+                        <!-- Handle -->
+                        <rect x="75" y="45" width="10" height="5" fill="#654321"/>
+                        <!-- Spout -->
+                        <rect x="80" y="50" width="5" height="10" fill="#654321"/>
+                        <!-- Buttons -->
+                        <rect x="25" y="50" width="5" height="5" fill="#FF0000"/>
+                        <rect x="35" y="50" width="5" height="5" fill="#00FF00"/>
+                        <!-- Screen -->
+                        <rect x="45" y="45" width="15" height="10" fill="#000000"/>
+                        <text x="52.5" y="52" font-size="4" fill="#00FF00" text-anchor="middle">COFFEE</text>
+                    </svg>
+                </div>
+
+                <!-- Pixel Art Coffee Cup -->
+                <div class="pixel-coffee-cup">
+                    <svg viewBox="0 0 50 50" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Cup -->
+                        <rect x="10" y="20" width="30" height="25" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+                        <!-- Handle -->
+                        <rect x="35" y="25" width="5" height="10" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+                        <!-- Coffee -->
+                        <rect x="12" y="22" width="26" height="20" fill="#8B4513"/>
+                        <!-- Foam -->
+                        <rect x="12" y="22" width="26" height="5" fill="#F5DEB3"/>
+                        <!-- Steam -->
+                        <line x1="20" y1="15" x2="20" y2="10" stroke="#FFFFFF" stroke-width="2"/>
+                        <line x1="25" y1="15" x2="25" y2="8" stroke="#FFFFFF" stroke-width="2"/>
+                        <line x1="30" y1="15" x2="30" y2="12" stroke="#FFFFFF" stroke-width="2"/>
+                    </svg>
+                </div>
+
+                <!-- Pixel Art To-Go Cup -->
+                <div class="pixel-to-go-cup">
+                    <svg viewBox="0 0 50 50" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Cup Body -->
+                        <polygon points="15,35 35,35 32,10 18,10" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+                        <!-- Lid -->
+                        <rect x="16" y="8" width="18" height="3" fill="#000000"/>
+                        <!-- Straw -->
+                        <rect x="28" y="5" width="2" height="25" fill="#FF69B4"/>
+                        <!-- Coffee -->
+                        <polygon points="17,33 33,33 31,12 19,12" fill="#8B4513"/>
+                        <!-- Foam -->
+                        <polygon points="17,15 33,15 31,12 19,12" fill="#F5DEB3"/>
+                    </svg>
+                </div>
+
+                <!-- Floating Coffee Beans -->
+                <div class="floating-beans">
+                    <span class="bean" style="left: 10%; animation-delay: 0s">🫘</span>
+                    <span class="bean" style="left: 20%; animation-delay: 1s">🫘</span>
+                    <span class="bean" style="left: 30%; animation-delay: 2s">🫘</span>
+                    <span class="bean" style="left: 40%; animation-delay: 0.5s">🫘</span>
+                    <span class="bean" style="left: 50%; animation-delay: 1.5s">🫘</span>
+                    <span class="bean" style="left: 60%; animation-delay: 2.5s">🫘</span>
+                    <span class="bean" style="left: 70%; animation-delay: 1s">🫘</span>
+                    <span class="bean" style="left: 80%; animation-delay: 0s">🫘</span>
+                    <span class="bean" style="left: 90%; animation-delay: 1.5s">🫘</span>
+                </div>
+            </div>
+
+            <div class="landing-content">
+                <h1 class="landing-title">☕ Brew Quest ☕</h1>
+
+                <p class="landing-subtitle">
+                    Discover, unlock & collect delicious coffee recipes!
+                </p>
+
+                <button id="start-button" class="start-button">
+                    Start Your Coffee Journey!!
+                </button>
+
+                <div class="emoji-row">
+                    <span class="bouncing-emoji" style="animation-delay: 0s">☕</span>
+                    <span class="bouncing-emoji" style="animation-delay: 0.2s">🥛</span>
+                    <span class="bouncing-emoji" style="animation-delay: 0.4s">🍫</span>
+                    <span class="bouncing-emoji" style="animation-delay: 0.6s">🧊</span>
+                    <span class="bouncing-emoji" style="animation-delay: 0.8s">✨</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Recipe Gallery Page -->
+    <div id="gallery-page" class="page">
+        <div class="gallery-container">
+            <!-- Header -->
+            <div class="gallery-header">
+                <div class="header-top">
+                    <h1 class="gallery-title">☕ Brew Quest</h1>
+                    <button id="home-button" class="home-button">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                            <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                        </svg>
+                        Home
+                    </button>
+                </div>
+                
+                <div class="progress-section">
+                    <div class="progress-text">
+                        <span id="progress-label">Collection Progress: 0 / 8</span>
+                        <span id="progress-percent">0% Complete</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div id="progress-fill" class="progress-fill"></div>
+                    </div>
+                </div>
+
+                <div id="victory-alert" class="victory-alert hidden">
+                    <svg class="trophy-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+                        <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+                        <path d="M4 22h16"></path>
+                        <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
+                        <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
+                        <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
+                    </svg>
+                    <p>🎉 Congratulations! You've unlocked all coffee recipes! You're a true coffee master! ☕✨</p>
+                </div>
+            </div>
+
+            <!-- Recipe Grid -->
+            <div id="recipe-grid" class="recipe-grid">
+                <!-- Recipe cards will be inserted here by JavaScript -->
+            </div>
+
+            <!-- Hint -->
+            <div class="hint">
+                <svg class="sparkles-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"></path>
+                    <path d="M5 3v4"></path>
+                    <path d="M19 17v4"></path>
+                    <path d="M3 5h4"></path>
+                    <path d="M17 19h4"></path>
+                </svg>
+                Click on locked cards to unlock new recipes! Click unlocked cards to see the full recipe.
+            </div>
+        </div>
+    </div>
+
+    <!-- Confetti Container -->
+    <div id="confetti-container" class="confetti-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
